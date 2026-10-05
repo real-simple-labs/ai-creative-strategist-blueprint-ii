@@ -16,8 +16,9 @@ The live [Course Home](https://realsimplelabs.notion.site/AI-Creative-Strategist
 - [Week 3 — Shared Brain and Multiplayer AI](slides/week-3-shared-brain-and-multiplayer-ai.pdf)
 - [September 8 — Grace Clark guest session](slides/2026-09-08-grace-clark-guest-session.pdf)
 - [September 22 — Meet Your First AI Teammate](slides/2026-09-22-meet-your-first-ai-teammate-maneesh-apte-dhruv-amin.pdf)
+- [September 29 — Andrei Lunev and Ruslan Galba guest session](slides/2026-09-29-andrei-lunev-ruslan-galba-guest-session.pdf)
 
-Week 4 had no slide deck. The live hub does not currently provide separate Week 5 or Week 6 main-session decks. The Week 6 page repeats the September 22 guest deck, so it is archived only once here.
+Week 4 had no slide deck. The live hub does not currently provide separate Week 5 or Week 6 main-session decks. The September 29 guest deck is archived above from the Week 6 page.
 
 ## Archived images
 

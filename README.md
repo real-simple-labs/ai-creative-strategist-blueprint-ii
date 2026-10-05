@@ -113,10 +113,11 @@ If you are new to Claude Code, Codex, GitHub, or MCPs, begin with Week 0. Otherw
 
 - Main session: [watch](https://www.youtube.com/watch?v=JghUa2UcIIc) · [verbatim transcript](sessions/2026-09-24-parker-course-session-5-transcript.md)
 
-### Bonus — September 29 with Andre Lunev and Ruslan
+### Bonus — September 29 with Andrei Lunev and Ruslan Galba
 
 - Recording: [watch](https://youtu.be/q7fHj4Yo5-s)
 - Archive: [verbatim transcript](sessions/2026-09-29-parker-course-bonus-session-2-transcript.md)
+- Slides: [archived PDF](resources/slides/2026-09-29-andrei-lunev-ruslan-galba-guest-session.pdf)
 
 ### Week 6 — Landing Pages and Putting the System Together
 
